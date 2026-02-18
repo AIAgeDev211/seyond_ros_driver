@@ -63,6 +63,6 @@ jobs:
           file: Dockerfile.deb
           platforms: linux/amd64
           push: true
-          tags: ghcr.io/metrolla-inc/seyond_drivers:${{ steps.tag.outputs.tag }}-deb
-          cache-from: type=registry,ref=ghcr.io/metrolla-inc/seyond_drivers:latest-deb
-          cache-to: type=registry,ref=ghcr.io/metrolla-inc/seyond_drivers:latest-deb,mode=max
+          tags: ghcr.io/metrolla-inc/seyond_drivers:${{ steps.tag.outputs.tag }}-hb
+          cache-from: type=registry,ref=ghcr.io/metrolla-inc/seyond_drivers:latest-hb
+          cache-to: type=registry,ref=ghcr.io/metrolla-inc/seyond_drivers:latest-hb,mode=max
